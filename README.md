@@ -1,7 +1,7 @@
  
 
 
-> このページを開く [https://saito-programming.github.io/MakeCodeArcade-8-1/](https://saito-programming.github.io/MakeCodeArcade-8-1/)
+> このページを開く [https://saito-programming.github.io/MakeCodeArcade-8-1a/](https://saito-programming.github.io/MakeCodeArcade-8-1a/)
 
 ## 拡張機能として使用
 
@@ -10,7 +10,7 @@
 * [https://arcade.makecode.com/](https://arcade.makecode.com/) を開く
 * **新しいプロジェクト** をクリックしてください
 * ギアボタンメニューの中にある **拡張機能** をクリックしてください
-* **https://github.com/saito-programming/MakeCodeArcade-8-1** を検索してインポートします。
+* **https://github.com/saito-programming/MakeCodeArcade-8-1a** を検索してインポートします。
 
 ## このプロジェクトを編集します
 
@@ -18,7 +18,7 @@ MakeCode でこのリポジトリを編集します。
 
 * [https://arcade.makecode.com/](https://arcade.makecode.com/) を開く
 * **読み込む** をクリックし、 **URLから読み込む...** をクリックしてください
-* **https://github.com/saito-programming/MakeCodeArcade-8-1** を貼り付けてインポートをクリックしてください
+* **https://github.com/saito-programming/MakeCodeArcade-8-1a** を貼り付けてインポートをクリックしてください
 
 #### メタデータ (検索、レンダリングに使用)
 
